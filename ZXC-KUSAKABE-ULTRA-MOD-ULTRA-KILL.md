@@ -1,3 +1,7 @@
+Новая схема 
+
+![image](https://github.com/diablo22813/SISA/assets/136726977/043ebb51-ae9f-4b21-af25-8b980888b2fb)
+
 ### **Схема**
 
 ![image](https://github.com/diablo22813/SISA/assets/136726977/03627e10-24d7-426c-9abd-9637ad430413)
